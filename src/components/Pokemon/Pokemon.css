@@ -1,0 +1,27 @@
+.pokemon_card ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.pokemon_card li {
+    background-color: #FFF;
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 60px;
+    border-radius: 30px;
+    padding: 1rem 1rem 1rem 1rem;
+    width: 400px;
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 2rem;
+    justify-content: center;
+}
+
+
+.pokemon_card h1 {
+    text-align: center;
+    font-size: 72px;
+}
+

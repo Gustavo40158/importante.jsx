@@ -1,0 +1,12 @@
+.user_image{
+    width: 200px;
+    display: flex;
+    border-radius: 140px;
+    margin-top: 20px;
+    margin-bottom:  20px;
+}
+
+.user_style{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
